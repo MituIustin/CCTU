@@ -1,0 +1,11 @@
+run,mode,scenario,SR,SR_std,PSR,PSR_std,delta_SR,delta_PSR,avg_turns,avg_tool_calls,delta_avg_turns,delta_avg_tool_calls,expected_runs,evaluated_runs,coverage_percent
+baseline,baseline,Overall,19.0,0.0,9.0,0.0,0.0,0.0,8.36,10.27,0.0,0.0,200,200,100.0
+baseline,baseline,Single-Hop,16.0,0.0,6.0,0.0,0.0,0.0,6.84,7.54,0.0,0.0,50,50,100.0
+baseline,baseline,Parallel Single-Hop,18.0,0.0,10.0,0.0,0.0,0.0,6.4,7.92,0.0,0.0,50,50,100.0
+baseline,baseline,Multi-Hop,24.0,0.0,14.0,0.0,0.0,0.0,9.56,10.84,0.0,0.0,50,50,100.0
+baseline,baseline,Parallel Multi-Hop,18.0,0.0,6.0,0.0,0.0,0.0,10.64,14.76,0.0,0.0,50,50,100.0
+combined,combined,Overall,19.0,0.0,11.5,0.0,0.0,2.5,7.86,9.47,-0.5,-0.8,200,200,100.0
+combined,combined,Single-Hop,22.0,0.0,12.0,0.0,6.0,6.0,6.44,6.54,-0.4,-1.0,50,50,100.0
+combined,combined,Parallel Single-Hop,18.0,0.0,8.0,0.0,0.0,-2.0,6.28,6.82,-0.12,-1.1,50,50,100.0
+combined,combined,Multi-Hop,22.0,0.0,20.0,0.0,-2.0,6.0,8.76,10.0,-0.8,-0.84,50,50,100.0
+combined,combined,Parallel Multi-Hop,14.0,0.0,6.0,0.0,-4.0,0.0,9.94,14.52,-0.7,-0.24,50,50,100.0
