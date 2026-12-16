@@ -1,0 +1,31 @@
+run,mode,scenario,SR,SR_std,PSR,PSR_std,delta_SR,delta_PSR,avg_turns,avg_tool_calls,delta_avg_turns,delta_avg_tool_calls,expected_runs,evaluated_runs,coverage_percent
+qwen38,baseline,Overall,19.5,0.0,7.0,0.0,0.0,0.0,8.17,10.03,0.0,0.0,200,200,100.0
+qwen38,baseline,Single-Hop,22.0,0.0,6.0,0.0,0.0,0.0,6.56,6.4,0.0,0.0,50,50,100.0
+qwen38,baseline,Parallel Single-Hop,22.0,0.0,10.0,0.0,0.0,0.0,6.12,7.34,0.0,0.0,50,50,100.0
+qwen38,baseline,Multi-Hop,18.0,0.0,10.0,0.0,0.0,0.0,9.6,10.54,0.0,0.0,50,50,100.0
+qwen38,baseline,Parallel Multi-Hop,16.0,0.0,2.0,0.0,0.0,0.0,10.4,15.84,0.0,0.0,50,50,100.0
+baseline,baseline,Overall,19.0,0.0,9.0,0.0,-0.5,2.0,8.36,10.27,0.19,0.24,200,200,100.0
+baseline,baseline,Single-Hop,16.0,0.0,6.0,0.0,-6.0,0.0,6.84,7.54,0.28,1.14,50,50,100.0
+baseline,baseline,Parallel Single-Hop,18.0,0.0,10.0,0.0,-4.0,0.0,6.4,7.92,0.28,0.58,50,50,100.0
+baseline,baseline,Multi-Hop,24.0,0.0,14.0,0.0,6.0,4.0,9.56,10.84,-0.04,0.3,50,50,100.0
+baseline,baseline,Parallel Multi-Hop,18.0,0.0,6.0,0.0,2.0,4.0,10.64,14.76,0.24,-1.08,50,50,100.0
+qwen38-combined,combined,Overall,18.0,0.0,11.5,0.0,-1.5,4.5,8.06,9.87,-0.11,-0.16,200,200,100.0
+qwen38-combined,combined,Single-Hop,20.0,0.0,12.0,0.0,-2.0,6.0,6.3,6.8,-0.26,0.4,50,50,100.0
+qwen38-combined,combined,Parallel Single-Hop,16.0,0.0,8.0,0.0,-6.0,-2.0,6.9,7.38,0.78,0.04,50,50,100.0
+qwen38-combined,combined,Multi-Hop,24.0,0.0,20.0,0.0,6.0,10.0,9.06,9.94,-0.54,-0.6,50,50,100.0
+qwen38-combined,combined,Parallel Multi-Hop,12.0,0.0,6.0,0.0,-4.0,4.0,10.0,15.36,-0.4,-0.48,50,50,100.0
+combined,combined,Overall,19.0,0.0,11.5,0.0,-0.5,4.5,7.86,9.47,-0.31,-0.56,200,200,100.0
+combined,combined,Single-Hop,22.0,0.0,12.0,0.0,0.0,6.0,6.44,6.54,-0.12,0.14,50,50,100.0
+combined,combined,Parallel Single-Hop,18.0,0.0,8.0,0.0,-4.0,-2.0,6.28,6.82,0.16,-0.52,50,50,100.0
+combined,combined,Multi-Hop,22.0,0.0,20.0,0.0,4.0,10.0,8.76,10.0,-0.84,-0.54,50,50,100.0
+combined,combined,Parallel Multi-Hop,14.0,0.0,6.0,0.0,-2.0,4.0,9.94,14.52,-0.46,-1.32,50,50,100.0
+qwen38-combined_run3,combined,Overall,21.5,0.0,13.5,0.0,2.0,6.5,7.76,8.96,-0.41,-1.07,200,200,100.0
+qwen38-combined_run3,combined,Single-Hop,24.0,0.0,10.0,0.0,2.0,4.0,6.2,6.38,-0.36,-0.02,50,50,100.0
+qwen38-combined_run3,combined,Parallel Single-Hop,16.0,0.0,6.0,0.0,-6.0,-4.0,6.06,6.28,-0.06,-1.06,50,50,100.0
+qwen38-combined_run3,combined,Multi-Hop,24.0,0.0,22.0,0.0,6.0,12.0,8.86,9.12,-0.74,-1.42,50,50,100.0
+qwen38-combined_run3,combined,Parallel Multi-Hop,22.0,0.0,16.0,0.0,6.0,14.0,9.92,14.08,-0.48,-1.76,50,50,100.0
+qwen38-combined_run4,combined,Overall,19.0,0.0,8.5,0.0,-0.5,1.5,7.73,8.99,-0.44,-1.04,200,200,100.0
+qwen38-combined_run4,combined,Single-Hop,26.0,0.0,10.0,0.0,4.0,4.0,6.34,5.7,-0.22,-0.7,50,50,100.0
+qwen38-combined_run4,combined,Parallel Single-Hop,18.0,0.0,4.0,0.0,-4.0,-6.0,6.28,7.06,0.16,-0.28,50,50,100.0
+qwen38-combined_run4,combined,Multi-Hop,16.0,0.0,12.0,0.0,-2.0,2.0,8.84,9.52,-0.76,-1.02,50,50,100.0
+qwen38-combined_run4,combined,Parallel Multi-Hop,16.0,0.0,8.0,0.0,0.0,6.0,9.46,13.68,-0.94,-2.16,50,50,100.0
