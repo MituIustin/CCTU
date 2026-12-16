@@ -1,0 +1,11 @@
+run,mode,scenario,SR,SR_std,PSR,PSR_std,delta_SR,delta_PSR,avg_turns,avg_tool_calls,delta_avg_turns,delta_avg_tool_calls,expected_runs,evaluated_runs,coverage_percent
+qwen38,baseline,Overall,19.5,0.0,7.0,0.0,0.0,0.0,8.17,10.03,0.0,0.0,200,200,100.0
+qwen38,baseline,Single-Hop,22.0,0.0,6.0,0.0,0.0,0.0,6.56,6.4,0.0,0.0,50,50,100.0
+qwen38,baseline,Parallel Single-Hop,22.0,0.0,10.0,0.0,0.0,0.0,6.12,7.34,0.0,0.0,50,50,100.0
+qwen38,baseline,Multi-Hop,18.0,0.0,10.0,0.0,0.0,0.0,9.6,10.54,0.0,0.0,50,50,100.0
+qwen38,baseline,Parallel Multi-Hop,16.0,0.0,2.0,0.0,0.0,0.0,10.4,15.84,0.0,0.0,50,50,100.0
+qwen38-combined_run3,combined,Overall,21.5,0.0,13.5,0.0,2.0,6.5,7.76,8.96,-0.41,-1.07,200,200,100.0
+qwen38-combined_run3,combined,Single-Hop,24.0,0.0,10.0,0.0,2.0,4.0,6.2,6.38,-0.36,-0.02,50,50,100.0
+qwen38-combined_run3,combined,Parallel Single-Hop,16.0,0.0,6.0,0.0,-6.0,-4.0,6.06,6.28,-0.06,-1.06,50,50,100.0
+qwen38-combined_run3,combined,Multi-Hop,24.0,0.0,22.0,0.0,6.0,12.0,8.86,9.12,-0.74,-1.42,50,50,100.0
+qwen38-combined_run3,combined,Parallel Multi-Hop,22.0,0.0,16.0,0.0,6.0,14.0,9.92,14.08,-0.48,-1.76,50,50,100.0
